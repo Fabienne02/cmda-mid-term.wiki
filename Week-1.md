@@ -3,7 +3,7 @@ Week 1
 - takenverdeling
 - animatie mogelijkheden bekeken
 - Design verbeteringen
-- CMS curus
+- CMS cursus
 
 ## Animatie mogelijkheden bekeken
 Zie comments: 
@@ -19,4 +19,20 @@ David: <br>
 los ziet het er goed uit, ik zou het in de context moeten zien denk ik om meer te kunnen zeggen, het voelt in iedergeval wel cmd
 
 ## CMS cursus 
+
+[Jamstack](https://jamstack.org/why-jamstack/)
+Javascript, API, Mark-up(HTML, CSS)
+Prerendering & Decoupling
+Site generator(static or dynamic) & headless CMS
+(site generator => Sveltkit & Prismic.io)
+static: html staat al klaar, sneller
+Dynamic: haalt pas html op wanneer request
+
+Voordelen 
+Verschillende webadressen onder dezelfde backend
+Performance
+Developer experience
+Prismicio.io
+CMS licentie
+beter email adres ipv github connect
 
