@@ -1,4 +1,4 @@
-Week 1
+In week 1 hebben we vooral onze doelen en het progress van CMD-Agency bekeken en gecombineerd. Hierbij hebben we gekeken naar de takemverdeling en waar wij kunnen in springen voor CMD Agency. We hebben de mogelijkheid van belevenis in het lezen besproken in de vorm van componenten SVG animaties. Hierbij hebben we enkele Design veranderingen toegepast zodat we de CMS template skelet definities kunnen vormgeving. Hierbij hebben we besloten elke van de 4 hoofdstukken een eigen "pagina" te geven en deze te linken in een hoofd/verzamel pagina (index pagina). En om de week af te sluiten hebben we een CMS cursus gevolgd van Joost en de basis van de content types neergezet voor volgende week. Hierbij hebben we besloten met VUE.JS te werken. Dit heb ik over het wekend behandeld in de vorm van een interactieve tutorial en uitleg video's.
 
 - takenverdeling
 - animatie mogelijkheden bekeken
@@ -11,9 +11,9 @@ Zie comments:
 https://xd.adobe.com/view/249224fa-ce6f-40b8-8b87-f008222b0c0e-71c1/
 
 ## Design verbeteringen
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/Table%20animation%20setup.png">
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/val%20voor%20animaties%20en%20plaatjes.png">
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/zwart%20val%20design.png">
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/Table%20animation%20setup.png" width=530>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/val%20voor%20animaties%20en%20plaatjes.png" width=530>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/zwart%20val%20design.png" width=530>
 
 ## Feedback
 David: <br>
@@ -39,7 +39,7 @@ beter email adres ipv github connect
 
 ## Index
 Tot slot heb ik gekeken naar het ontwerp van de index pagina
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png">
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png">
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png" width=530>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png" width=530>
 
 
