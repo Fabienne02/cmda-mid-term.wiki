@@ -4,6 +4,7 @@ Week 1
 - animatie mogelijkheden bekeken
 - Design verbeteringen
 - CMS cursus
+- Verzamel pagina/ index
 
 ## Animatie mogelijkheden bekeken
 Zie comments: 
@@ -35,4 +36,10 @@ Developer experience
 Prismicio.io
 CMS licentie
 beter email adres ipv github connect
+
+## Index
+Tot slot heb ik gekeken naar het ontwerp van de index pagina
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png">
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png">
+
 
