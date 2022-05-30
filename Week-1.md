@@ -14,9 +14,9 @@ Zie comments: <br><br>[XD Link](https://xd.adobe.com/view/249224fa-ce6f-40b8-8b8
 ## Design verbeteringen
 Gekeken naar het huidige design vond ik dat de style, ervaring en dynamic van CMD niet goed terug kwam in de gevisualiseerde content. Dit hebben we besproken en ik heb een paar content componenten opgesteld in XD en deze voorgelegt aan CMD Agency en de opdrachtgevers. <br><br>
 
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/Table%20animation%20setup.png" width=530>
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/zwart%20val%20design.png" width=530>
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/val%20voor%20animaties%20en%20plaatjes.png" width=530>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/Table%20animation%20setup.png" width=500>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/zwart%20val%20design.png" width=500>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/val%20voor%20animaties%20en%20plaatjes.png" width=500>
 
 ## Feedback
 David: <br>
@@ -46,7 +46,7 @@ Dynamic: haalt pas html op wanneer request
 
 ## Index
 Tot slot heb ik gekeken naar het ontwerp van de index pagina en hierbij twee opzetten gemaakt die ik donderdag ga voorleggen aan beide CMD Agency en de opdrachtgevers <br><br>
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png" width=530>
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png" width=530>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png" width=500>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png" width=500>
 
 
