@@ -51,4 +51,8 @@ Tot slot heb ik gekeken naar het ontwerp van de index pagina en hierbij twee opz
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%201.png" width=500>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/verzamel%20pagina%202.png" width=500>
 
+## Mingle
+Voorhoede:
+Leerzame presentatie gehad over componenten in combinatie met een opdracht van elsefier. Deze opdracht was handig omdat wij deze week ook naar componenten gingen kijken voor onze CMS. Het was n leuk kantoor op goede locatie, en tof om een insight van dit bedrijf te zien. Ze hebben toffe opdrachten waar je veel van kan leren, zoals video stream site.
+
 
