@@ -6,7 +6,7 @@ In week twee hebben we een sprint planning gemaakt voor de komende week, deze op
 
 ## Sprint planning
 We hebben een planning gemaakt voor de sprints en deze taken onderling verdeeld. <br>
-Dit izet er als volgt uit: <br>
+Dit ziet er als volgt uit: <br>
 
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/sprint-planning-1.jpg" width=500>
 
@@ -17,3 +17,6 @@ Ik heb een interactieve VUE.JS tutorial gevolgd om de basis van VUE te leren en 
 ```
 <br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/vue.js%20congrats.jpg" width=500>
+
+## Code review
+verkoop beter waarom je view gebruikt 
