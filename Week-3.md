@@ -13,10 +13,10 @@ We hebben het design structuur bekeken definitief gemaakt en verdeeld in compone
 
 ## Verdeling componenten
 Aan de hand van deze verdeling hebben we elke component toegewezen zoals te zien in onze Notion documentatie
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/sprint-planning-3.jpg">
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/sprint-planning-3.jpg" width=500>
 
 ## Eerste component
 Ik heb mijn eerste component gemaakt in view: SwitchCardComponent.Vue
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-new.png">
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-old.png">
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-new.png" width=500>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-old.png" width=500>
 
