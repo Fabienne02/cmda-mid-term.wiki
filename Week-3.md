@@ -16,7 +16,7 @@ Aan de hand van deze verdeling hebben we elke component toegewezen zoals te zien
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/sprint-planning-3.jpg" width=500>
 
 ## Eerste component
-Ik heb mijn eerste component gemaakt in view: SwitchCardComponent.Vue
+Ik heb mijn eerste component gemaakt in view: SwitchCardComponent.Vue <br><br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-new.png" width=200>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-old.png" width=200>
 
