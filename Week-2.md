@@ -19,4 +19,11 @@ Ik heb een interactieve VUE.JS tutorial gevolgd om de basis van VUE te leren en 
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/vue.js%20congrats.jpg" width=500>
 
 ## Code review
-verkoop beter waarom je view gebruikt 
+Robert:
+```
+verkoop beter waarom je view gebruikt
+```
+Voor de rest goed verwoord en door gaan met werkwijze en goed documenteren
+
+## Design review
+Joeri:
