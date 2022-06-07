@@ -21,7 +21,7 @@ Ik heb een interactieve VUE.JS tutorial gevolgd om de basis van VUE te leren en 
 ## Code review
 Robert:
 ```
-verkoop beter waarom je view gebruikt
+Onderbouw de keuze van VUE.JS beter uit zodat dit voor de opdracht gever nuttig en onderbouwend overkomt
 ```
 Voor de rest goed verwoord en door gaan met werkwijze en goed documenteren
 
