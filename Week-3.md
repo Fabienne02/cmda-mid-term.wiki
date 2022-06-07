@@ -16,7 +16,7 @@ We hebben het design structuur bekeken definitief gemaakt en verdeeld in compone
 [XD link](https://xd.adobe.com/view/89e5537a-a7a5-441d-9a56-9702fa227ca4-dcb6/)
 
 ## Verdeling componenten
-Aan de hand van deze verdeling hebben we elke component toegewezen zoals te zien in onze Notion documentatie
+Aan de hand van deze verdeling hebben we elke component toegewezen zoals te zien in onze Notion documentatie<br><br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/sprint-planning-3.jpg" width=500>
 
 ## Eerste component
