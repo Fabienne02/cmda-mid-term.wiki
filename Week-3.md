@@ -2,9 +2,13 @@ In week 2 zijn we vooral bezig geweest met het verdelen van het design in compon
 Het liefst willen we die deze week afhebben. 
 
 ## Week 3
+* Meeting opdrachtgever
 * Design in componenten
 * Verdeling componenten
 * Eerste component
+
+## Meeting opdrachtgever
+> Het is handiger als jullie focussen op het opzetten van de back-end eerst en het design overlaten aan de UX/UI Stagires
 
 ## Design in componenten
 We hebben het design structuur bekeken definitief gemaakt en verdeeld in componenten met bijpassende namen, zodat we een overicht konden maken met ale to do componenten en deze verdelen.
