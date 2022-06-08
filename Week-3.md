@@ -33,17 +33,21 @@ Na het bekijken van onze persoonlijke compententies en de tijdsduur van dit proj
 ## Code review
 Joost:
 ```
-Maak een duidelijke planning, wat is de plan van aanpak nu. Waar ga je helpen aan de code en mischien kun je al iets in HTML en CSS maken voordat je de CMS kiest
+Maak een duidelijke planning, 
+wat is de plan van aanpak nu. 
+Waar ga je helpen aan de code en 
+misschien kun je al iets in HTML en 
+CSS maken voordat je de CMS kiest
 ```
 
 ## Design review
 Vassilis:
 ```
-Scherm tussen telefoon en website ontwerpen <br><br>
+Scherm tussen telefoon en website ontwerpen 
 
-Kleine veranderingen bij design toch toevoegen <br><br>
+Kleine veranderingen bij design toch toevoegen 
 
-Blijven toevoegen en documenteren <br><br>
+Blijven toevoegen en documenteren 
 ```
 
 
