@@ -27,3 +27,14 @@ Voor de rest goed verwoord en door gaan met werkwijze en goed documenteren
 
 ## Design review
 Joeri:
+```
+Overall is de huisstijl goed te herkennen, kijk uit met het gebruik van zwarte vlakken dit leest niet prettig en creëert een compleet ander design (zie onder aan pagina)
+
+Menu is niet goed herkenbaar als menu
+
+Er zijn veel lange stukken tekst, kijk of je hier sub kopjes in kan zetten voor grotere leesbaarheid
+
+Knoppen op pagina 1 zijn niet goed herkenbaar als knoppen
+
+Waarom de sterren op pagina 3? Als dit geen huisstijl is kijken of dat mooier kan
+```
