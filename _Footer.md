@@ -1,0 +1,6 @@
+- [Debrief](https://github.com/Fabienne02/cmda-mid-term/wiki/Debrief)
+- [Persoonlijke competenties en leerdoelen](https://github.com/Fabienne02/cmda-mid-term/wiki/Persoonlijke-competenties-en-leerdoelen)
+- [Week 1](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-1)
+- [Week 2](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-2)
+- [Week 3](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-3)
+- [Week 4](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-4)
