@@ -27,6 +27,7 @@ Aan de hand van deze verdeling hebben we elke component toegewezen zoals te zien
 Ik heb mijn eerste component gemaakt in view: SwitchCardComponent.Vue <br><br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-new.png" width=200>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/card-old.png" width=200>
+[Zie code hier](https://github.com/Fabienne02/cmda-mid-term/blob/main/CardSwitch.vue)
 
 ## samenwerkings gesprek
 Wij vonden de samenwerking tussen cmd en CMd Agecy niet soepel lopen vooral omdat wij de leerdoelen die vereist te behalen waren tijdesn deze minor niet konden halen op desgin basis. Hierbij was het design al voor ons voorgelegt maar was het vanuit de minor de bedoeling dat wij hier ook volledig insteek op zouden hebben wat niet gebeurd was en ook geen ruimte voor werd gegeven. Wij hebben voor gelegd om weg te stappen van de samenwerking met CMD Agency en dit besproken met de coaches en opdrachtgever. Hierbij zijn we bij nader het gesprek tot de conclusie gekomen de samenwerking voort te zetten maar het design met aanpak van beide partijen om te gooien.<br>
