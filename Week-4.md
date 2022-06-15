@@ -11,4 +11,4 @@ Na aanleiding van de workshop van vorige week hebben we de uitgewerkte component
 
 ## Quote component 
 Ik heb deze week mijn Quote component gemaakt.
-<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/quotecomp.jpg"" width=500>
+<img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/quotecomp.jpg" width=500>
