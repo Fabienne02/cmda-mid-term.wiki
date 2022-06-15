@@ -10,5 +10,5 @@ Na aanleiding van de workshop van vorige week hebben we de uitgewerkte component
 [XD Link](https://xd.adobe.com/view/a483d1fe-f95e-4dd1-ad34-9657366f738f-f1d0/)
 
 ## Quote component 
-Ik heb deze week mijn Quote component gemaakt.
+Ik heb deze week mijn Quote component gemaakt. <br><br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/quotecomp.jpg" width=700>
