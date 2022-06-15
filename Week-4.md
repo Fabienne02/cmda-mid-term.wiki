@@ -12,3 +12,6 @@ Na aanleiding van de workshop van vorige week hebben we de uitgewerkte component
 ## Quote component 
 Ik heb deze week mijn Quote component gemaakt. <br><br>
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/quotecomp.jpg" width=700>
+
+# Voorbeeld code
+[Zie code hier](https://github.com/Fabienne02/cmda-mid-term/blob/main/QuoteComp.vue)
