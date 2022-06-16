@@ -3,6 +3,8 @@ In week 4 hebben we het definitieve design met z'n alle opgezet en zijn we begon
 ## Week 4
 * Definitieve Design
 * Quote component
+* Design review
+* Code review
 
 ## Definitieve Design
 Na aanleiding van de workshop van vorige week hebben we de uitgewerkte componenten samengevoegd in een ontwerp zoals hieronder<br><br>
@@ -15,3 +17,14 @@ Ik heb deze week mijn Quote component gemaakt. <br><br>
 
 # Voorbeeld code
 [Zie code hier](https://github.com/Fabienne02/cmda-mid-term/blob/main/QuoteComp.vue)
+
+## Design review
+vasilis:
+* css type element
+* shadow hover shaduw verder in diepte van quotecomp
+* Lees meer knoppen text vouwt uit
+
+## Code review 
+Joost:
+* Breng meer structuur aan in de folder en branches
+* Gebruik geen h1 in componenten 
