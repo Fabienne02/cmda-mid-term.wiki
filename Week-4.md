@@ -6,6 +6,7 @@ In week 4 hebben we het definitieve design met z'n alle opgezet en zijn we begon
 * Design review
 * Code review
 * Tijdlijn component
+* Index page
 
 ## Definitieve Design
 Na aanleiding van de workshop van vorige week hebben we de uitgewerkte componenten samengevoegd in een ontwerp zoals hieronder<br><br>
