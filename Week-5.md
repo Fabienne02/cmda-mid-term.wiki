@@ -219,7 +219,7 @@ Ik heb een header component gemaakt voor elke pagina.  <br><br>
 
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/bulletpoint%20%2B%20header%20.jpg" width=500>
 
-* Summary / bulletpoint Comp 
-Daarnaast heb ik bulletpoint component gemaakt en de summary component verbeterd in content, responsiveness en positionering.
+## Summary / bulletpoint Comp 
+Daarnaast heb ik bulletpoint component gemaakt en de summary component verbeterd in content, responsiveness en positionering. <br><br>
 
 <img src="https://github.com/Fabienne02/cmda-mid-term/blob/main/Assets%20mp/summary%20comp.png" width=500>
