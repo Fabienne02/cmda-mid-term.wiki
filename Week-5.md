@@ -39,13 +39,9 @@ toetsplan van CMD is anders dan die van HvA.
 
 David: uitklap dingetje i is popup, en driehoek is detaillist?
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d49e5961-6607-47b8-bc6c-3f0f3a0a6ddf/Untitled.png)
-
 Volle breedte ipv kwart van scherm (popup Element)
 
 NSE resultaten open blijven lijkt op popup maar is anders.
-
-![Dit is niet mogelijk met de CMS want de content is staat niet uitgelijnd, staat gewoon naast elkaar. dus de componenten vallen naast elkaar.](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7a21faf5-668f-462b-82eb-bb436bc0b25a/Untitled.png)
 
 Dit is niet mogelijk met de CMS want de content is staat niet uitgelijnd, staat gewoon naast elkaar. dus de componenten vallen naast elkaar.
 
