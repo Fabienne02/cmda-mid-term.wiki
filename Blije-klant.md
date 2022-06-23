@@ -1,0 +1,5 @@
+# Blije klant
+
+Om een blije klant de realiseren hebben we twee eindgesprekken gehouden. 1 aan het begin van week 5 en een op donderdag. Hierbij was het voor ons duidelijk wat we moesten behalen in de laatste drie dagen om onze klant zo blij mogelijk te maken. Bij het eerste gesprek was het voor de opdrachtgevers nog niet duidelijk wat ze opgeleverd zou krijgen, waar we precies stonden en of het überhaupt een bruikbare website was. Hier hebben wij de rest van de sprint ons best op gedaan om donderdag wat aan de opdrachtgever tel aten zie wat niet alleen tastbaar voelde maar ook bruikbaar door middel van de CMS te presenteren. En alle pagina’s vol content te hebben.
+
+> Ik ben wel blij, wel een beetje spannend want ik heb zelf nog niks gedaan met het CMS dus het is voor mij een aanname dat het fijn werkt. Maar van uitgaande van de demonstratie ben ik tevreden!
