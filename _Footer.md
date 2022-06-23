@@ -1,4 +1,5 @@
 - [Debrief](https://github.com/Fabienne02/cmda-mid-term/wiki/Debrief)
+- [Blije klant](https://github.com/Fabienne02/cmda-mid-term/wiki/Blije-klant)
 - [Persoonlijke competenties en leerdoelen](https://github.com/Fabienne02/cmda-mid-term/wiki/Persoonlijke-competenties-en-leerdoelen)
 - [Reflectie Leerdoelen & Competenties](https://github.com/Fabienne02/cmda-mid-term/wiki/Reflectie-Leerdoelen-&-Competenties)
 - [Reflectie Rubric](https://github.com/Fabienne02/cmda-mid-term/wiki/Reflectie-Rubric)
