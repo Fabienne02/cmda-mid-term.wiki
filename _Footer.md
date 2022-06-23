@@ -1,6 +1,7 @@
 - [Debrief](https://github.com/Fabienne02/cmda-mid-term/wiki/Debrief)
 - [Persoonlijke competenties en leerdoelen](https://github.com/Fabienne02/cmda-mid-term/wiki/Persoonlijke-competenties-en-leerdoelen)
 - [Reflectie Leerdoelen & Competenties](https://github.com/Fabienne02/cmda-mid-term/wiki/Reflectie-Leerdoelen-&-Competenties)
+- [Reflectie Rubric](https://github.com/Fabienne02/cmda-mid-term/wiki/Reflectie-Rubric)
 - [Week 1](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-1)
 - [Week 2](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-2)
 - [Week 3](https://github.com/Fabienne02/cmda-mid-term/wiki/Week-3)
